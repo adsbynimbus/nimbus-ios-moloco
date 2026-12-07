@@ -392,9 +392,8 @@ final class MockNativeAdView: UIView, MolocoNativeAdViewType {
 
 final class MockNativeAssets: NSObject, MolocoNativeAdAssests {
     var appIcon: UIImage? { nil }
-    var mainImage: UIImage? { nil }
     var title: String { "Title" }
-    // `description` comes from NSObject
+    var mediaView: UIView? { nil }
     var sponsorText: String { "Sponsored" }
     var ctaTitle: String { "Install" }
     var rating: Double { 4.5 }

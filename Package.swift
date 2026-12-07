@@ -11,7 +11,7 @@ var package = Package(
            targets: ["NimbusMolocoKit"])
     ],
     dependencies: [
-        .package(url: "https://github.com/moloco/moloco-sdk-ios-spm", from: "4.4.1")
+        .package(url: "https://github.com/moloco/moloco-sdk-ios-spm", from: "4.13.0")
     ],
     targets: [
         .target(
